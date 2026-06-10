@@ -1,0 +1,15 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\Usuario\Downloads\TP2-Pedro-Henrique-Menezes-Cosme-2021075677\tp2-zip\d_reg.net
+Start Time: Thu Jun  4 01:19:12 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Total elapsed time: 0.081 seconds.
+
+Files loaded:
+C:\Users\Usuario\Downloads\TP2-Pedro-Henrique-Menezes-Cosme-2021075677\tp2-zip\d_reg.net
+C:\Users\Usuario\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Usuario\AppData\Local\LTspice\lib\cmp\standard.bjt
+
